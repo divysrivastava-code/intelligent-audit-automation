@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-06",
+  "records": [
+    {
+      "active": true,
+      "terminated": true,
+      "privileged": true,
+      "approved": false,
+      "roles": [
+        "create_payment",
+        "approve_payment"
+      ],
+      "evidence": "",
+      "review_due": "2026-11-01"
+    },
+    {
+      "active": true,
+      "terminated": false,
+      "privileged": false,
+      "roles": [
+        "read"
+      ],
+      "evidence": "Synthetic ticket 1",
+      "review_due": "2027-01-01"
+    }
+  ]
+}
